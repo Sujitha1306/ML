@@ -1,0 +1,7 @@
+[2026-04-23 20:09:40,160] [INFO] Job started
+[2026-04-23 20:09:40,160] [INFO] Config loaded — seed=42, window=5, version=v1
+[2026-04-23 20:09:40,168] [INFO] Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+[2026-04-23 20:09:40,169] [INFO] Rolling mean computed — window=5, NaN rows excluded=4
+[2026-04-23 20:09:40,170] [INFO] Signal generated — total signals=9996, signal_rate=0.4920
+[2026-04-23 20:09:40,170] [INFO] Metrics summary — rows_processed=9996, signal_rate=0.4920, latency_ms=10, seed=42
+[2026-04-23 20:09:40,170] [INFO] Job ended — status=success, latency_ms=10
